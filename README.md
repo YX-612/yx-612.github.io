@@ -8,9 +8,11 @@ Hand-written static site: HTML + CSS only, no build step, no external fonts or f
 
 | Path | What |
 |---|---|
-| `index.html` | the single page: hero, selected work (gacha-lab / LedgerFlow / psy-lab), background, toolbox, contact |
+| `index.html` | the single page: hero, selected work (gacha-lab / LedgerFlow / psy-lab), background, team, contact |
 | `assets/style.css` | the blue-white theme |
 | `assets/resume.pdf` | public résumé — phone number removed |
+| `assets/team-poster.jpg` | 《专业团队》 poster (1920×1080) — the Our Team section |
+| `assets/team-avatar.jpg` | square avatar cut from the suit tile |
 
 ## Preview locally
 
