@@ -314,6 +314,53 @@ a { color: inherit; }
   .contact h2 br { display: none; }
 }
 
+/* ---------------- Team ---------------- */
+.team-panel {
+  margin-top: 26px; background: #fff; border: 1px solid var(--line);
+  padding: 30px 34px 24px;
+  box-shadow: 0 30px 60px -48px rgba(22, 50, 79, .38);
+}
+.team-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 22px; margin-bottom: 22px; }
+.team-intro { flex: 1 1 420px; }
+.team-intro .eyebrow { font-size: 11px; }
+.team-intro h3 {
+  font-family: var(--serif); font-size: clamp(26px, 2.8vw, 38px); line-height: 1.3;
+  margin: 8px 0 8px; color: var(--navy); font-weight: 700; letter-spacing: .02em;
+}
+.team-lede { margin: 0; color: var(--muted); max-width: 38em; font-size: 15px; }
+.team-stats { display: flex; gap: 0; list-style: none; margin: 0; padding: 0; }
+.team-stats li { border-left: 1px solid var(--line); padding: 2px 22px; }
+.team-stats li:first-child { border-left: none; }
+.team-stats strong { display: block; font-family: var(--serif); font-size: 34px; line-height: 1.15; color: var(--navy); }
+.team-stats span { display: block; font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+
+.team-photo { margin: 0; border: 1px solid var(--line); background: #e9eae6; overflow: hidden; }
+.team-photo > img { display: block; width: 100%; height: auto; }
+.team-caption {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px;
+  background: var(--navy); color: #fff; padding: 11px 20px;
+}
+.team-avatar { width: 42px; height: 42px; border-radius: 50%; object-fit: cover; border: 1px solid rgba(255,255,255,.55); }
+.team-cap-name { font-family: var(--serif); font-size: 22px; font-weight: 700; letter-spacing: .08em; }
+.team-cap-role { font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: #A9C6DF; }
+.team-cap-foot { margin-left: auto; font-family: var(--mono); font-size: 11px; letter-spacing: .12em; color: #7FA3C2; }
+
+.team-roles { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; }
+.team-roles li { font-size: 12px; color: var(--muted); border: 1px solid var(--line); background: var(--bg); padding: 4px 13px; border-radius: 999px; }
+.team-quote { margin: 18px 0 0; font-family: var(--serif); font-size: 15px; color: var(--navy); }
+.team-quote span { font-family: var(--sans); font-size: 12px; color: var(--muted); margin-left: 10px; }
+
+@media (max-width: 760px) {
+  .team-panel { padding: 22px 18px 20px; }
+  .team-top { gap: 16px; }
+  .team-stats li { padding: 2px 16px; }
+  .team-stats li:first-child { padding-left: 0; }
+  .team-stats strong { font-size: 28px; }
+  .team-cap-role { width: 100%; order: 5; }
+  .team-cap-foot { margin-left: 0; width: 100%; order: 6; }
+  .team-quote span { display: block; margin: 4px 0 0; }
+}
+
 /* Print: only the work page in a readable form */
 @media print {
   .site-header, .skip, .contact, .site-footer { display: none; }
